@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9SxjfNhm9/aMvzgi2SwIUhnavtv90HztMUQ/qMvOCmeunEaA3CHrxW1yC2AO6XTbJD2osRpZm0jyOUAyg4gqoA==",
+  "dgSpecHash": "EiAth+8h+SE=",
   "success": true,
-  "projectFilePath": "D:\\DotnetMicroservices\\LesJackson\\PlatformService\\PlatformService.csproj",
+  "projectFilePath": "d:\\DotnetMicroservices\\LesJackson\\PlatformService\\PlatformService.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Hi\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\Hi\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
